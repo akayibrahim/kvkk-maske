@@ -1,0 +1,6 @@
+node_modules/
+.DS_Store
+# vault files hold real values in plain text: never commit them
+v.json
+*.vault.json
+vault*.json

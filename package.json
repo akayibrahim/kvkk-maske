@@ -1,0 +1,12 @@
+{
+  "name": "kvkk-maske",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "Masks personal data in Turkish text locally before it goes to an AI model, unmasks the reply locally, and reports what was hidden.",
+  "exports": { ".": "./src/index.ts" },
+  "bin": { "kvkk-maske": "bin/kvkk-maske" },
+  "engines": { "node": ">=24" },
+  "scripts": { "test": "node --test test/*.test.ts", "bench": "node bench/run.ts" }
+}
